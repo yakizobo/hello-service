@@ -2,9 +2,9 @@ name: "hello"
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 jobs:
   hello:
     uses: yakizobo/.github/.github/workflows/cicd.yaml@main
 
-    
